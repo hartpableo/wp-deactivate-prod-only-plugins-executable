@@ -28,6 +28,7 @@ plugins=(
 	"shortpixel-image-optimiser"
 	"object-cache-pro"
 	"imagify"
+	"imagify-bulk-optimizations-cron"
 	"wordfence"
 	"trusona",
 	"malcare-security"
